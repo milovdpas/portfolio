@@ -420,7 +420,7 @@ export const projects = [
             nl: 'Accessibility vragenlijst-app',
         },
         description: {
-            en: 'We build a questionnaire app for the dutch accessibility organization',
+            en: 'We built a questionnaire app for Accessibility, a Dutch accessibility organization.',
             nl: 'We bouwden een vragenlijst-app voor de Nederlandse organisatie Accessibility',
         },
         blocks: [

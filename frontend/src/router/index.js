@@ -7,13 +7,13 @@ import {applyRouteSeo} from "@/utils/routeSeo"
 const routes = [
     {
         path: '/',
-        name: 'default',
+        name: 'home',
         component: () => import('../views/HomeView.vue')
     },
     {
+        // Legacy URL: one home page, one URL (nginx also 301s /home -> /).
         path: '/home',
-        name: 'home',
-        component: () => import('../views/HomeView.vue')
+        redirect: '/',
     },
     {
         path: '/projects',

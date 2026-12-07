@@ -16,7 +16,7 @@
       <div class="buttons-con">
         <div class="action-link-wrap">
           <a @click="goBack" class="link-button link-back-button">{{ $t('notFound.goBack') }}</a>
-          <router-link to="/home" class="link-button">{{ $t('notFound.goHome') }}</router-link>
+          <router-link to="/" class="link-button">{{ $t('notFound.goHome') }}</router-link>
         </div>
       </div>
     </div>

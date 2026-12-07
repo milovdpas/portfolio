@@ -27,11 +27,15 @@ const i18n = createI18n({
     messages: {en, nl},
 });
 
+// Keep <html lang> in step with the rendered language (search engines, screen readers).
+document.documentElement.lang = i18n.global.locale;
+
 export function setLocale(locale) {
     if (!locales.includes(locale)) {
         return;
     }
     i18n.global.locale = locale;
+    document.documentElement.lang = locale;
     try {
         localStorage.setItem(STORAGE_KEY, locale);
     } catch (e) {

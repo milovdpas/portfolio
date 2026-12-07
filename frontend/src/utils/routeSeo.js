@@ -13,7 +13,6 @@ import {setPageMeta, resetPageMeta, withSiteName, SITE_NAME} from '@/utils/seo';
 
 // Route name -> i18n `seo` key for the static pages.
 const PAGE_SEO = {
-    default: 'home',
     home: 'home',
     projects: 'projects',
     experience: 'experience',
@@ -21,8 +20,11 @@ const PAGE_SEO = {
     contact: 'contact',
 };
 
+// Canonical URL: no query string and no trailing slash ("/projects/" -> "/projects"),
+// so URL variants of a page all point Google at the same one.
 function currentUrl(route) {
-    return window.location.origin + route.path;
+    const path = route.path.length > 1 ? route.path.replace(/\/+$/, '') : route.path;
+    return window.location.origin + path;
 }
 
 export function applyRouteSeo(route) {

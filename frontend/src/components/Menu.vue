@@ -19,7 +19,7 @@
       </router-link>
       <div class="menu-con">
         <div class="icons">
-          <router-link to="/home" @click="toggle" :aria-label="$t('menu.home')"><img v-once :src="icons.home" class="icon"
+          <router-link to="/" @click="toggle" :aria-label="$t('menu.home')"><img v-once :src="icons.home" class="icon"
                                                                                        width="80" height="80"
                                                                                        alt="home icon"/></router-link>
           <a href="mailto:vanderpasmilo@gmail.com" :aria-label="$t('menu.mail')"><img v-once :src="icons.mail"
