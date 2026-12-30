@@ -91,7 +91,7 @@
 
 <script>
 // import Swiper core and required modules
-import {Navigation, Pagination} from 'swiper';
+import {Navigation, Pagination} from 'swiper/modules';
 
 // Import Swiper Vue.js components
 import {Swiper, SwiperSlide} from 'swiper/vue';
