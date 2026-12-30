@@ -13,6 +13,8 @@
 }
 
 .swiper-pagination {
+  // swiper 9+ defaults the horizontal bullet pagination to bottom: 8px; v8 used 10px, keep that.
+  --swiper-pagination-bottom: 10px;
   position: absolute;
   margin-top: 2em;
   left: 0;
