@@ -82,7 +82,8 @@ export default {
         return;
       this.loading = true;
       try {
-        await Axios.noAuth(import.meta.env.VITE_API_URL + `/api/contact`, 'POST', this.form);
+        // locale: the API sends the sender a confirmation mail in the site's language.
+        await Axios.noAuth(import.meta.env.VITE_API_URL + `/api/contact`, 'POST', {...this.form, locale: this.$i18n.locale});
       } catch (error) {
         if (import.meta.env.VITE_APP_DEBUG === 'true') {
           console.log(error)
